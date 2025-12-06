@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maze & Pathfinding Visualizer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Maze & Pathfinding Visualizer</h1>
+    <div class="controls">
+      <select id="algorithm-select">
+        <option value="astar">A* (A-star)</option>
+        <option value="dijkstra">Dijkstra</option>
+        <option value="bfs">BFS</option>
+        <option value="dfs">DFS</option>
+      </select>
+      <button id="visualize-btn">Visualize</button>
+      <button id="clear-path-btn">Clear Path</button>
+      <button id="clear-walls-btn">Clear Walls</button>
+      <button id="generate-maze-btn">Random Maze</button>
+      <label>Speed:
+        <select id="speed-select">
+          <option value="20">Slow</option>
+          <option selected value="8">Normal</option>
+          <option value="2">Fast</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <div id="grid"></div>
+    <aside class="legend">
+      <p><b>Left click:</b> toggle wall</p>
+      <p><b>Shift + Click:</b> set start</p>
+      <p><b>Ctrl/Cmd + Click:</b> set end</p>
+      <p><b>Drag:</b> draw walls</p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
